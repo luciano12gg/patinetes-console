@@ -1,0 +1,14 @@
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\obj\Debug\net8.0\actividad 5 individual.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\obj\Debug\net8.0\actividad 5 individual.AssemblyInfoInputs.cache
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\obj\Debug\net8.0\actividad 5 individual.AssemblyInfo.cs
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\obj\Debug\net8.0\actividad 5 individual.csproj.CoreCompileInputs.cache
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\bin\Debug\net8.0\actividad 5 individual.exe
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\bin\Debug\net8.0\actividad 5 individual.deps.json
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\bin\Debug\net8.0\actividad 5 individual.runtimeconfig.json
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\bin\Debug\net8.0\actividad 5 individual.dll
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\bin\Debug\net8.0\actividad 5 individual.pdb
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\obj\Debug\net8.0\actividad 5 individual.dll
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\obj\Debug\net8.0\refint\actividad 5 individual.dll
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\obj\Debug\net8.0\actividad 5 individual.pdb
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\obj\Debug\net8.0\actividad 5 individual.genruntimeconfig.cache
+C:\Users\luchi\OneDrive\Desktop\visual studio\actividad 5 individual\actividad 5 individual\obj\Debug\net8.0\ref\actividad 5 individual.dll
